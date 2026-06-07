@@ -45,7 +45,7 @@ int main() {
     double weight_scale = 0.9;
     double time_step = 1.0;
     
-    std::cout<<"Running g-h filetr with the following parameters:"<<std::endl;
+    std::cout<<"Running g-h filter with the following parameters:"<<std::endl;
     std::cout<<"Initial Estimate: "<<initial_estimate<<std::endl;
     std::cout<<"Measurements: ";    for (const auto& measurement : measurements) {
         std::cout << measurement << " ";    }
